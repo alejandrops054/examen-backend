@@ -1,0 +1,12 @@
+examen\demo\exception\PokemonNotFoundException.class
+examen\demo\service\PokemonService.class
+examen\demo\dto\PokemonResponse$Estadistica.class
+examen\demo\repository\SearchLogRepository.class
+examen\demo\config\WebClientConfig.class
+examen\demo\dto\PokemonResponse.class
+examen\demo\entity\SearchLog.class
+examen\demo\router\PokemonRouter.class
+examen\demo\handler\PokemonHandler.class
+examen\demo\DemoApplication.class
+examen\demo\config\SwaggerConfig.class
+examen\demo\controller\PokemonController.class
